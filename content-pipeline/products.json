@@ -1,0 +1,37 @@
+{
+  "_note": "One entry per product. status 'hold' = not on sale: never add a price. status 'draft' = live product, needs approval before posting. image paths are relative to this folder.",
+  "brand": {
+    "name": "Haiders hub",
+    "tagline": "Home & Kitchen Storage",
+    "store_url": "https://haidershub.myshopify.com",
+    "whatsapp": "wa.me/923292014980",
+    "delivery": "Delivery in Pakistan: Rs 250"
+  },
+  "products": [
+    {
+      "id": "fruit-organiser",
+      "name": "2-Tier Round Steel Fruit Organiser",
+      "category": "home",
+      "status": "draft",
+      "image": "images/fruit-organiser.webp",
+      "photo_fit": "cover",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "price": "Rs 3,199",
+      "headline": "Phal rakhne ki pyari jagah",
+      "lines": [
+        "Phal counter ya dining table par sajayein.",
+        "Do tier, round steel design."
+      ],
+      "link": "https://haidershub.myshopify.com/products/2-tier-round-steel-fruit-organizer",
+      "hashtags": [
+        "#fruitorganizer",
+        "#fruitbasket",
+        "#kitchendecor",
+        "#haidershub"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+name: Content pipeline
+
+# Makes print, Pinterest, Instagram, story and video files for each product in
+# content-pipeline/products.json. It only builds files and saves them as a
+# downloadable artifact. It never posts to Instagram, Pinterest, Canva or anywhere else.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "content-pipeline/products.json"
+      - "content-pipeline/images/**"
+      - "content-pipeline/make_content.py"
+      - "content-pipeline/fonts/**"
+      - ".github/workflows/content-pipeline.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: content-pipeline
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install free tools
+        run: |
+          python -m pip install --disable-pip-version-check "pillow>=10"
+          ffmpeg -version | head -n 1
+
+      - name: Build content files
+        working-directory: content-pipeline
+        run: python make_content.py --out output
+
+      - name: Check every product has all files
+        working-directory: content-pipeline
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          ids = [p["id"] for p in json.load(open("products.json"))["products"]]
+          need = ["print-a5.pdf", "pinterest-1000x1500.jpg", "instagram-1080x1350.jpg",
+                  "story-1080x1920.jpg", "video-1080x1920.mp4", "post-text.txt"]
+          missing = [f"{i}/{n}" for i in ids for n in need if not os.path.exists(f"output/{i}/{n}")]
+          print("missing:", missing or "none")
+          sys.exit(1 if missing else 0)
+          PY
+          cat output/checks.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: haiders-hub-content
+          path: content-pipeline/output/
+          retention-days: 3
+          if-no-files-found: error

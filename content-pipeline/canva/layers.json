@@ -1,0 +1,322 @@
+{
+ "fruit-organiser": {
+  "instagram": {
+   "background": "canva/fruit-organiser-instagram-background.jpg",
+   "size": [
+    1080,
+    1350
+   ],
+   "texts": [
+    {
+     "text": "HAIDERS HUB",
+     "top": 56.0,
+     "size": 34,
+     "fill": [
+      122,
+      78,
+      50
+     ],
+     "font": "sans",
+     "spaced": true
+    },
+    {
+     "text": "Home & Kitchen Storage",
+     "top": 106.0,
+     "size": 30,
+     "fill": [
+      109,
+      93,
+      78
+     ],
+     "font": "sans"
+    },
+    {
+     "text": "2-Tier Round Steel Fruit",
+     "top": 932.0,
+     "size": 66,
+     "fill": [
+      44,
+      33,
+      26
+     ],
+     "font": "serif"
+    },
+    {
+     "text": "Organiser",
+     "top": 999.0,
+     "size": 66,
+     "fill": [
+      44,
+      33,
+      26
+     ],
+     "font": "serif"
+    },
+    {
+     "text": "Rs 3,199",
+     "top": 1122.0,
+     "size": 72,
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "font": "sans"
+    },
+    {
+     "text": "Delivery in Pakistan: Rs 250   |   Order on WhatsApp",
+     "top": 1243.0,
+     "size": 32,
+     "fill": [
+      109,
+      93,
+      78
+     ],
+     "font": "sans"
+    }
+   ],
+   "pills": [
+    [
+     0,
+     0,
+     959,
+     741,
+     40
+    ],
+    [
+     60,
+     173,
+     1020,
+     915,
+     40
+    ],
+    [
+     60,
+     164,
+     1019,
+     905,
+     40
+    ],
+    [
+     346,
+     1095,
+     734,
+     1207,
+     56
+    ]
+   ]
+  },
+  "pinterest": {
+   "background": "canva/fruit-organiser-pinterest-background.jpg",
+   "size": [
+    1000,
+    1500
+   ],
+   "texts": [
+    {
+     "text": "HAIDERS HUB",
+     "top": 51.851851851851855,
+     "size": 31,
+     "fill": [
+      122,
+      78,
+      50
+     ],
+     "font": "sans",
+     "spaced": true
+    },
+    {
+     "text": "Home & Kitchen Storage",
+     "top": 97.66666666666666,
+     "size": 27,
+     "fill": [
+      109,
+      93,
+      78
+     ],
+     "font": "sans"
+    },
+    {
+     "text": "2-Tier Round Steel Fruit",
+     "top": 1112.5185185185185,
+     "size": 61,
+     "fill": [
+      44,
+      33,
+      26
+     ],
+     "font": "serif"
+    },
+    {
+     "text": "Organiser",
+     "top": 1175.1851851851852,
+     "size": 61,
+     "fill": [
+      44,
+      33,
+      26
+     ],
+     "font": "serif"
+    },
+    {
+     "text": "Rs 3,199",
+     "top": 1289.166666666667,
+     "size": 66,
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "font": "sans"
+    },
+    {
+     "text": "Delivery in Pakistan: Rs 250   |   Order on WhatsApp",
+     "top": 1400.8518518518522,
+     "size": 29,
+     "fill": [
+      109,
+      93,
+      78
+     ],
+     "font": "sans"
+    }
+   ],
+   "pills": [
+    [
+     0,
+     0,
+     887,
+     938,
+     37
+    ],
+    [
+     56,
+     158,
+     944,
+     1097,
+     37
+    ],
+    [
+     56,
+     149,
+     943,
+     1087,
+     37
+    ],
+    [
+     321,
+     1264,
+     679,
+     1368,
+     52
+    ]
+   ]
+  },
+  "story": {
+   "background": "canva/fruit-organiser-story-background.jpg",
+   "size": [
+    1080,
+    1920
+   ],
+   "texts": [
+    {
+     "text": "HAIDERS HUB",
+     "top": 270.0,
+     "size": 34,
+     "fill": [
+      122,
+      78,
+      50
+     ],
+     "font": "sans",
+     "spaced": true
+    },
+    {
+     "text": "Phal rakhne ki pyari jagah",
+     "top": 320.0,
+     "size": 64,
+     "fill": [
+      44,
+      33,
+      26
+     ],
+     "font": "serif"
+    },
+    {
+     "text": "2-Tier Round Steel Fruit",
+     "top": 1192.0,
+     "size": 66,
+     "fill": [
+      44,
+      33,
+      26
+     ],
+     "font": "serif"
+    },
+    {
+     "text": "Organiser",
+     "top": 1259.0,
+     "size": 66,
+     "fill": [
+      44,
+      33,
+      26
+     ],
+     "font": "serif"
+    },
+    {
+     "text": "Rs 3,199",
+     "top": 1382.0,
+     "size": 72,
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "font": "sans"
+    },
+    {
+     "text": "Delivery in Pakistan: Rs 250   |   Order on WhatsApp",
+     "top": 1503.0,
+     "size": 32,
+     "fill": [
+      109,
+      93,
+      78
+     ],
+     "font": "sans"
+    }
+   ],
+   "pills": [
+    [
+     0,
+     0,
+     939,
+     754,
+     40
+    ],
+    [
+     70,
+     420,
+     1010,
+     1175,
+     40
+    ],
+    [
+     70,
+     411,
+     1009,
+     1165,
+     40
+    ],
+    [
+     346,
+     1355,
+     734,
+     1467,
+     56
+    ]
+   ]
+  }
+ }
+}
