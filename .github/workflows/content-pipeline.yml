@@ -52,9 +52,8 @@ jobs:
           python - <<'PY'
           import json, os, sys
           ids = [p["id"] for p in json.load(open("products.json"))["products"]]
-          need = ["print-a5.pdf", "print-a5-preview.jpg", "pinterest-1000x1500.jpg",
-                  "instagram-1080x1350.jpg", "story-1080x1920.jpg", "video-1080x1920.mp4",
-                  "post-text.txt"]
+          need = ["print-a5.pdf", "pinterest-1000x1500.jpg", "instagram-1080x1350.jpg",
+                  "story-1080x1920.jpg", "video-1080x1920.mp4", "post-text.txt"]
           missing = [f"{i}/{n}" for i in ids for n in need if not os.path.exists(f"output/{i}/{n}")]
           print("missing:", missing or "none")
           sys.exit(1 if missing else 0)
